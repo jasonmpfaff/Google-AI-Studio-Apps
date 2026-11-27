@@ -1,0 +1,6 @@
+{
+  "name": "Vice Skies",
+  "description": "A 3D GTA-inspired open-sky arcade flight sandbox with a stylized coastal island city, switchable aircraft, stunt and delivery missions, and an escalating 5-star aerial pursuit system.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
